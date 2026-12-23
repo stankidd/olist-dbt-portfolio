@@ -1,0 +1,23 @@
+# Data files — download locally via scripts/load_data.py
+data/
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.python-version
+
+# Claude Code local config
+.claude/settings.json
+.mcp.json
+
+# OS
+.DS_Store
+# Local Claude Code workspace (skills, commands, agent config) — never committed
+.claude/
+.user.yml
